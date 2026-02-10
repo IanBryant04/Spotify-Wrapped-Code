@@ -2,7 +2,7 @@ import os
 import sys
 import time
 
-DATA_PATH = r"C:\Users\ballo\OneDrive\Desktop\Code\Other\LastFM\ianbryant123-Scrobbles.csv"
+DATA_PATH = r"Spotify_streams.csv"
 
 
 def main():
@@ -168,4 +168,5 @@ if __name__ == "__main__":
     try:
         main()
     except KeyboardInterrupt:
+
         exit_program()
